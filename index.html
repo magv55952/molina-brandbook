@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#24483A">
+<title>MOLINA · Libro de marca</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-80 -60 653 687'%3E%3Crect x='-80' y='-60' width='653' height='687' rx='120' fill='%2324483A'/%3E%3Cg fill='%23D6D8D3'%3E%3Cpath d='M0 0H55L246.7 427L219.9 492.1L55 127V567H0Z'/%3E%3Cpath d='M221 567H251L493 0H463Z'/%3E%3Crect x='463' width='30' height='567'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600;6..96,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --negro:#0F110F;--verde:#24483A;--concreto:#8C918B;--niebla:#D6D8D3;--hueso:#F2F2EE;--grafito:#565B55;
+  --line:#BFC2BC;--pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--niebla);color:var(--negro);line-height:1.55;font-size:16px}
+img,svg{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:'Bodoni Moda',serif}
+.disp{font-family:'Bodoni Moda',serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;line-height:1.04}
+.wm{font-family:'Bodoni Moda',serif;font-weight:500;text-transform:uppercase;letter-spacing:.34em;padding-left:.34em;white-space:nowrap;line-height:1}
+.wm .k{margin-left:-.13em}
+.lab{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase}
+.m{fill:currentColor}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:20;background:rgba(36,72,58,.96);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+nav .in{display:flex;gap:6px;overflow-x:auto;padding:12px var(--pad);max-width:1200px;margin:0 auto;scrollbar-width:none}
+nav .in::-webkit-scrollbar{display:none}
+nav a{flex:none;color:var(--niebla);text-decoration:none;font-size:13px;font-weight:600;padding:7px 12px;border-radius:99px;border:1px solid rgba(214,216,211,.25)}
+nav a:hover{background:rgba(214,216,211,.12)}
+
+/* HERO */
+.hero{background:var(--verde);color:var(--niebla);min-height:92vh;display:flex;flex-direction:column;justify-content:space-between;padding:28px 0 40px}
+.hero .top{display:flex;justify-content:space-between;align-items:center}
+.hero .center{text-align:center;padding:60px 0}
+.hero .center svg{height:clamp(140px,26vw,240px);margin:0 auto}
+.hero .center .wm{font-size:clamp(28px,5vw,48px);margin-top:44px}
+.hero .center p{margin-top:22px;font-size:clamp(15px,2vw,18px);opacity:.85}
+.hero .bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;opacity:.85}
+
+/* SECCIONES */
+section{padding:clamp(64px,9vw,120px) 0}
+.s-verde{background:var(--verde);color:var(--niebla)}
+.s-hueso{background:var(--hueso)}
+.s-negro{background:var(--negro);color:var(--hueso)}
+.sh{display:grid;grid-template-columns:1fr;gap:14px;margin-bottom:clamp(32px,5vw,56px)}
+.sh .num{font-family:'Bodoni Moda',serif;font-size:18px;opacity:.6}
+.sh h2{font-family:'Bodoni Moda',serif;font-weight:600;font-size:clamp(36px,6vw,64px);line-height:1.02}
+.sh p{max-width:640px;font-size:clamp(16px,1.8vw,18px);opacity:.85}
+h3{font-family:'Bodoni Moda',serif;font-weight:600;font-size:clamp(22px,3vw,28px);margin:48px 0 18px}
+h3:first-child{margin-top:0}
+.note{font-size:14px;opacity:.75;margin-top:14px}
+.tagx{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border-radius:99px;border:1px solid currentColor;opacity:.75}
+
+.g2{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.g3{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.g4{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.panel{border-radius:20px;padding:clamp(22px,3vw,34px);position:relative;overflow:hidden}
+.cap{font-size:13px;font-weight:600;margin-top:12px;opacity:.75}
+
+/* ESENCIA */
+.words{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.word{border-top:1px solid rgba(214,216,211,.35);padding-top:18px}
+.word b{display:block;font-family:'Bodoni Moda',serif;font-weight:600;font-size:34px;text-transform:uppercase;letter-spacing:.03em;margin-bottom:6px}
+.list{list-style:none;display:grid;gap:10px}
+.list li{padding-left:22px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:1px;background:currentColor}
+.quote{font-family:'Bodoni Moda',serif;font-size:clamp(26px,4vw,40px);line-height:1.15;font-weight:500}
+
+/* LOGO */
+.logo-box{border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:320px;padding:40px 20px;position:relative}
+.logo-box .cap{position:absolute;left:20px;bottom:16px;margin:0}
+.clear{position:relative;padding:44px;border:1px dashed var(--grafito);display:inline-block}
+.clear::before,.clear::after{content:"x";position:absolute;font-size:13px;font-weight:700;color:var(--grafito)}
+.clear::before{top:12px;left:50%;transform:translateX(-50%)}
+.clear::after{left:14px;top:50%;transform:translateY(-50%)}
+.wrong{border-radius:16px;min-height:200px;display:flex;align-items:center;justify-content:center;position:relative;background:var(--hueso)}
+.wrong .x{position:absolute;top:12px;right:14px;width:26px;height:26px;border-radius:50%;background:var(--negro);color:var(--hueso);display:grid;place-items:center;font-size:15px;font-weight:700}
+.wrong .cap{position:absolute;left:16px;bottom:12px;margin:0}
+
+/* COLOR */
+.bar{display:flex;border-radius:18px;overflow:hidden;min-height:150px;border:1px solid var(--line)}
+.bar div{min-width:0}
+.sw{border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--hueso)}
+.sw .chip{height:140px}
+.sw .info{padding:16px 18px;font-size:13px;line-height:1.6}
+.sw .info b{font-size:17px;display:block;margin-bottom:4px}
+.combos{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.combo{border-radius:14px;padding:18px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+.combo b{font-size:20px}
+.combo small{font-size:13px}
+.no{outline:2px dashed #7d817b;outline-offset:-2px}
+
+/* TIPO */
+.spec{border-top:1px solid var(--line)}
+.spec div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.spec em{font-style:normal;font-size:13px;color:var(--grafito)}
+
+/* ELEMENTOS */
+.pattern{border-radius:20px;min-height:260px;background-color:var(--verde);background-image:repeating-linear-gradient(66.9deg,transparent 0 34px,rgba(214,216,211,.22) 34px 35px)}
+.photo{border-radius:20px;min-height:260px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;color:var(--hueso);background:radial-gradient(120% 80% at 30% 20%,#8C918B 0%,#565B55 45%,#0F110F 100%)}
+
+/* MOCKUPS */
+.mock{box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 40px -12px rgba(0,0,0,.28)}
+.card{aspect-ratio:9/5;border-radius:12px;padding:7% 7.5%;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.cc{aspect-ratio:85.6/54;border-radius:14px;padding:7%;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.fs{font-size:clamp(9px,1.25vw,12.5px);line-height:1.5}
+.stamps{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;width:72%}
+.stamp{aspect-ratio:1;border-radius:50%;border:1px solid var(--grafito);display:grid;place-items:center}
+.stamp.on{background:var(--verde);border-color:var(--verde);color:var(--niebla)}
+.stamp.on svg{height:46%}
+.stamp.gift{border-style:dashed}
+.field{border-bottom:1px solid var(--line);padding:6px 0 4px;display:flex;justify-content:space-between;gap:10px}
+.a4{aspect-ratio:210/297;background:#fff;border-radius:6px;padding:7% 8%;display:flex;flex-direction:column;font-size:clamp(8.5px,1.05vw,11.5px);line-height:1.55}
+.a4 table{width:100%;border-collapse:collapse;margin-top:6%}
+.a4 th{text-align:left;font-size:.85em;letter-spacing:.14em;text-transform:uppercase;color:var(--grafito);border-bottom:1px solid var(--negro);padding:6px 0}
+.a4 td{padding:7px 0;border-bottom:1px solid #E2E4DF}
+.a4 .r{text-align:right}
+.phone{aspect-ratio:9/16;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:9% 8%}
+.sq{aspect-ratio:4/5;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:8%}
+.hl{display:flex;gap:18px;flex-wrap:wrap}
+.hl div{text-align:center;font-size:12px;font-weight:600}
+.hl span{width:74px;height:74px;border-radius:50%;background:var(--verde);color:var(--niebla);display:grid;place-items:center;margin-bottom:8px;font-family:'Bodoni Moda',serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;border:3px solid var(--niebla);outline:1px solid var(--verde)}
+.sign{aspect-ratio:3.2/1;border-radius:8px;background:var(--verde);color:var(--niebla);display:flex;align-items:center;justify-content:center;gap:5%}
+.facade{background:linear-gradient(#55574F,#4A4C45);border-radius:20px;padding:6% 6% 0;overflow:hidden}
+.facade .glass{margin-top:6%;height:150px;background:linear-gradient(180deg,#2A2F2C,#1a1d1b);border-radius:6px 6px 0 0;display:flex;align-items:flex-end;justify-content:center;gap:8%;padding:0 10%}
+.facade .glass i{display:block;width:18%;height:70%;background:rgba(214,216,211,.06);border-top:2px solid rgba(214,216,211,.15)}
+.apron{width:min(260px,70%);aspect-ratio:3/4;margin:0 auto;background:var(--grafito);clip-path:polygon(30% 0,70% 0,72% 22%,100% 30%,94% 100%,6% 100%,0 30%,28% 22%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--niebla)}
+.cup{width:min(170px,60%);aspect-ratio:3/4;margin:0 auto;background:var(--hueso);clip-path:polygon(0 0,100% 0,86% 100%,14% 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:var(--verde)}
+.bag{width:min(220px,70%);aspect-ratio:4/5;margin:0 auto;background:var(--verde);border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:var(--niebla);position:relative}
+.bag::before{content:"";position:absolute;top:-22%;left:30%;width:40%;height:30%;border:3px solid var(--grafito);border-bottom:0;border-radius:50% 50% 0 0}
+.stage{border-radius:20px;padding:36px 20px;min-height:320px;display:flex;align-items:center;justify-content:center}
+.mail{background:#fff;border-radius:14px;padding:24px;font-size:14px;max-width:520px}
+.wa{background:#ECE5DD;border-radius:16px;padding:18px;max-width:420px}
+.wa .b{background:#fff;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.5;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+
+footer{background:var(--negro);color:var(--concreto);padding:48px 0;font-size:14px}
+footer .wm{color:var(--hueso);font-size:22px}
+@media(max-width:640px){
+  .hide-s{display:none}
+  .stamps{gap:6px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="iso" viewBox="0 0 493 567"><path d="M0 0H55L259.6 455.6L231.7 520.6L55 127V567H0Z"/><path d="M238 567H251L493 0H480Z"/><rect x="480" width="13" height="567"/></symbol>
+  <symbol id="iso-s" viewBox="0 0 493 567"><path d="M0 0H55L246.7 427L219.9 492.1L55 127V567H0Z"/><path d="M221 567H251L493 0H463Z"/><rect x="463" width="30" height="567"/></symbol>
+</svg>
+
+<nav><div class="in">
+  <a href="#esencia">Esencia</a><a href="#logo">Logo</a><a href="#color">Color</a><a href="#tipografia">Tipografía</a><a href="#elementos">Elementos</a><a href="#papeleria">Papelería</a><a href="#tarjetas">Tarjetas</a><a href="#redes">Redes</a><a href="#espacio">Espacio</a>
+</div></nav>
+
+<!-- PORTADA -->
+<header class="hero">
+  <div class="wrap top"><span class="lab">Libro de marca</span><span class="tagx">Propuesta para revisión</span></div>
+  <div class="wrap center">
+    <svg viewBox="0 0 493 567" class="m"><use href="#iso"/></svg>
+    <div class="wm">Molin<span class="k">a</span></div>
+    <p>Bogotá · Ciudad Jardín</p>
+  </div>
+  <div class="wrap bottom"><span>Para Joel Alejandro Molina</span><span>Versión 1 · diciembre 2026</span></div>
+</header>
+
+<!-- 01 ESENCIA -->
+<section id="esencia" class="s-verde">
+  <div class="wrap">
+    <div class="sh"><span class="num">01</span><h2>Esencia</h2><p>Lo que es Molina, en tus propias palabras. Todo lo que sigue en este libro sale de aquí.</p></div>
+    <p class="quote">Una barbería en Ciudad Jardín que crece hacia un salón para hombres y mujeres, sin estereotipos.</p>
+    <h3 style="margin-top:56px">Personalidad</h3>
+    <div class="words">
+      <div class="word"><b>Imponente</b>Se hace respetar sin levantar la voz. Seguridad, presencia y estándar alto.</div>
+      <div class="word"><b>Feliz</b>El cliente viene a disfrutar su tiempo. Cercanía, buena energía y trato amable.</div>
+      <div class="word"><b>Creativa</b>Cada corte tiene intención. Detalle, estilo propio y ganas de proponer.</div>
+    </div>
+    <div class="g2" style="margin-top:56px">
+      <div><h3 style="margin-top:0">Así somos</h3><ul class="list">
+        <li>Con clase, aunque no sea de traje.</li>
+        <li>Hablamos con respeto y con seguridad.</li>
+        <li>Para todo el que valore su imagen, hombre o mujer.</li>
+        <li>Moderna, minimalista y limpia.</li>
+        <li>Un lugar para disfrutar el tiempo, con buena música (afro house moderno).</li>
+      </ul></div>
+      <div><h3 style="margin-top:0">Así no somos</h3><ul class="list">
+        <li>Ruido, colores fuertes ni estética de barrio recargada.</li>
+        <li>Fanatismo de ningún tipo.</li>
+        <li>Nada que se vea descuidado o poco higiénico.</li>
+        <li>Clichés de «barbería solo para hombres».</li>
+        <li>Rojo, en ninguna pieza.</li>
+      </ul></div>
+    </div>
+    <h3 style="margin-top:56px">Cómo hablamos</h3>
+    <div class="g2">
+      <div class="panel" style="background:rgba(214,216,211,.1)"><span class="lab" style="opacity:.7">Sí</span><p class="serif" style="font-size:24px;margin-top:10px">«Agenda tu cita. Te esperamos.»</p></div>
+      <div class="panel" style="background:rgba(15,17,15,.25)"><span class="lab" style="opacity:.7">No</span><p class="serif" style="font-size:24px;margin-top:10px;opacity:.6;text-decoration:line-through">«¡¡¡SÚPER PROMO LOCA, CORRE YA!!!»</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 LOGO -->
+<section id="logo">
+  <div class="wrap">
+    <div class="sh"><span class="num">02</span><h2>Logo</h2><p>Una M hecha de dos trazos: uno grueso y uno fino, que se encuentran sin tocarse. Dos personas, un mismo estándar.</p></div>
+    <div class="logo-box" style="background:var(--hueso);min-height:440px">
+      <svg viewBox="0 0 493 567" style="height:200px;color:var(--verde)" class="m"><use href="#iso"/></svg>
+      <div class="wm" style="font-size:34px;margin-top:40px;color:var(--verde)">Molin<span class="k">a</span></div>
+      <span class="cap">Logo principal · vertical</span>
+    </div>
+    <h3>Versiones</h3>
+    <div class="g3">
+      <div class="logo-box" style="background:var(--verde);color:var(--niebla);min-height:240px;flex-direction:row;gap:26px">
+        <svg viewBox="0 0 493 567" style="height:70px" class="m"><use href="#iso"/></svg><div style="width:1px;height:56px;background:rgba(214,216,211,.4)"></div><div class="wm" style="font-size:24px">Molin<span class="k">a</span></div>
+        <span class="cap">Horizontal · fachada y encabezados</span>
+      </div>
+      <div class="logo-box" style="background:var(--hueso);color:var(--verde);min-height:240px">
+        <svg viewBox="0 0 493 567" style="height:110px" class="m"><use href="#iso"/></svg>
+        <span class="cap">Símbolo solo</span>
+      </div>
+      <div class="logo-box" style="background:var(--hueso);color:var(--verde);min-height:240px">
+        <div class="wm" style="font-size:30px">Molin<span class="k">a</span></div>
+        <span class="cap">Solo el nombre</span>
+      </div>
+    </div>
+    <h3>Versión para tamaños pequeños</h3>
+    <div class="g2">
+      <div class="panel" style="background:var(--hueso)">
+        <div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap">
+          <div style="width:110px;height:110px;border-radius:50%;background:var(--verde);color:var(--niebla);display:grid;place-items:center"><svg viewBox="0 0 493 567" style="height:52px" class="m"><use href="#iso-s"/></svg></div>
+          <div style="width:48px;height:48px;border-radius:50%;background:var(--verde);color:var(--niebla);display:grid;place-items:center"><svg viewBox="0 0 493 567" style="height:23px" class="m"><use href="#iso-s"/></svg></div>
+          <div style="width:28px;height:28px;border-radius:50%;background:var(--verde);color:var(--niebla);display:grid;place-items:center"><svg viewBox="0 0 493 567" style="height:13px" class="m"><use href="#iso-s"/></svg></div>
+        </div>
+        <p class="cap">Por debajo de 48 px de alto o 12 mm impreso (perfil de redes, ícono, bordado, sello), se usa esta versión, con la línea fina más gruesa.</p>
+      </div>
+      <div class="panel" style="background:var(--hueso);display:flex;align-items:center;gap:28px;flex-wrap:wrap">
+        <div class="clear"><svg viewBox="0 0 493 567" style="height:120px;color:var(--verde)" class="m"><use href="#iso"/></svg></div>
+        <p style="font-size:14px;max-width:260px"><b>Zona de protección.</b> Alrededor del logo queda libre, como mínimo, un espacio igual a la mitad del ancho del símbolo (x). Ningún texto, borde ni imagen entra ahí.</p>
+      </div>
+    </div>
+    <h3>Usos incorrectos</h3>
+    <div class="g4">
+      <div class="wrong"><span class="x">✕</span><svg viewBox="0 0 493 567" style="height:110px;color:var(--verde);transform:scaleX(1.6)" class="m"><use href="#iso"/></svg><span class="cap">Deformarlo</span></div>
+      <div class="wrong" style="background:var(--negro)"><span class="x" style="background:var(--hueso);color:var(--negro)">✕</span><svg viewBox="0 0 493 567" style="height:110px;color:var(--verde)" class="m"><use href="#iso"/></svg><span class="cap" style="color:var(--concreto)">Verde sobre negro</span></div>
+      <div class="wrong"><span class="x">✕</span><svg viewBox="0 0 493 567" style="height:110px;color:var(--verde);transform:rotate(-14deg)" class="m"><use href="#iso"/></svg><span class="cap">Girarlo</span></div>
+      <div class="wrong"><span class="x">✕</span><svg viewBox="0 0 493 567" style="height:110px;color:var(--verde);filter:drop-shadow(6px 8px 4px rgba(0,0,0,.45))" class="m"><use href="#iso"/></svg><span class="cap">Sombras o efectos</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 COLOR -->
+<section id="color" class="s-hueso">
+  <div class="wrap">
+    <div class="sh"><span class="num">03</span><h2>Color</h2><p>Bosque nocturno, la paleta que elegiste. Mandan el verde y el gris; el negro queda para los detalles.</p></div>
+    <div class="bar">
+      <div style="flex:35;background:var(--verde)"></div><div style="flex:30;background:var(--niebla)"></div><div style="flex:15;background:var(--concreto)"></div><div style="flex:10;background:var(--hueso);border-left:1px solid var(--line)"></div><div style="flex:10;background:var(--negro)"></div>
+    </div>
+    <p class="note">Proporción de uso: verde 35 % · niebla 30 % · concreto 15 % · hueso 10 % · negro 10 %.</p>
+    <div class="g3" style="margin-top:28px">
+      <div class="sw"><div class="chip" style="background:var(--verde)"></div><div class="info"><b>Verde bosque</b>HEX #24483A<br>RGB 36 72 58<br>CMYK 50 0 19 72</div></div>
+      <div class="sw"><div class="chip" style="background:var(--niebla)"></div><div class="info"><b>Niebla</b>HEX #D6D8D3<br>RGB 214 216 211<br>CMYK 1 0 2 15</div></div>
+      <div class="sw"><div class="chip" style="background:var(--concreto)"></div><div class="info"><b>Concreto</b>HEX #8C918B<br>RGB 140 145 139<br>CMYK 3 0 4 43</div></div>
+      <div class="sw"><div class="chip" style="background:var(--hueso);border-bottom:1px solid var(--line)"></div><div class="info"><b>Hueso</b>HEX #F2F2EE<br>RGB 242 242 238<br>CMYK 0 0 2 5</div></div>
+      <div class="sw"><div class="chip" style="background:var(--negro)"></div><div class="info"><b>Negro carbón</b>HEX #0F110F<br>RGB 15 17 15<br>CMYK 12 0 12 93</div></div>
+      <div class="sw"><div class="chip" style="background:var(--grafito)"></div><div class="info"><b>Grafito · texto</b>HEX #565B55<br>RGB 86 91 85<br>CMYK 5 0 7 64</div></div>
+    </div>
+    <p class="note">Los valores CMYK son de referencia: antes de imprimir se confirman con una prueba de la imprenta.</p>
+    <h3>Combinaciones</h3>
+    <div class="combos">
+      <div class="combo" style="background:var(--verde);color:var(--niebla)"><b>Niebla sobre verde</b><small>Contraste 7,1 · la principal</small></div>
+      <div class="combo" style="background:var(--niebla);color:var(--verde)"><b>Verde sobre niebla</b><small>7,1 · versión clara</small></div>
+      <div class="combo" style="background:var(--niebla);border:1px solid var(--line)"><b>Negro sobre niebla</b><small style="color:var(--grafito)">13,2 · textos y precios</small></div>
+      <div class="combo" style="background:var(--concreto)"><b>Negro sobre concreto</b><small>5,9 · superficies medias</small></div>
+    </div>
+    <div class="combos" style="margin-top:12px">
+      <div class="combo no" style="background:var(--concreto);min-height:90px"><b style="color:var(--hueso)">Hueso sobre concreto</b><small>2,9 · no se lee</small></div>
+      <div class="combo no" style="background:var(--niebla);min-height:90px"><b style="color:var(--concreto)">Concreto sobre niebla</b><small style="color:var(--grafito)">2,2 · no se lee</small></div>
+      <div class="combo no" style="background:var(--negro);min-height:90px"><b style="color:var(--verde)">Verde sobre negro</b><small style="color:var(--concreto)">1,9 · no se lee</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 TIPOGRAFÍA -->
+<section id="tipografia">
+  <div class="wrap">
+    <div class="sh"><span class="num">04</span><h2>Tipografía</h2><p>Dos letras, cada una con su trabajo. Las dos son gratuitas (Google Fonts).</p></div>
+    <div class="g2">
+      <div class="panel" style="background:var(--verde);color:var(--niebla)">
+        <span class="lab" style="opacity:.7">Nombre y títulos</span>
+        <div class="disp" style="font-size:clamp(54px,8vw,92px);margin:18px 0 8px">Aa</div>
+        <p style="font-size:22px" class="serif">Bodoni Moda</p>
+        <p class="note">Peso 600–700, en mayúsculas. Nunca por debajo de 24 px ni en textos largos.</p>
+      </div>
+      <div class="panel" style="background:var(--hueso)">
+        <span class="lab" style="color:var(--grafito)">Textos, precios y botones</span>
+        <div style="font-size:clamp(54px,8vw,92px);font-weight:700;margin:18px 0 8px;line-height:1.04">Aa</div>
+        <p style="font-size:22px;font-weight:600">Manrope</p>
+        <p class="note">400 texto · 600 precios y etiquetas · 700 botones.</p>
+      </div>
+    </div>
+    <div class="spec" style="margin-top:32px">
+      <div><span class="disp" style="font-size:clamp(30px,5vw,52px)">Clase sin estereotipos</span><em>Título 1 · Bodoni 52</em></div>
+      <div><span class="disp" style="font-size:clamp(24px,3.6vw,36px)">Servicios</span><em>Título 2 · Bodoni 36</em></div>
+      <div><span class="disp" style="font-size:24px">Corte y barba</span><em>Título 3 · Bodoni 24</em></div>
+      <div><span style="font-size:18px">Un espacio para disfrutar el tiempo que pasas con nosotros.</span><em>Texto · Manrope 18</em></div>
+      <div><span class="lab">Bogotá · Ciudad Jardín</span><em>Etiqueta · Manrope 700, 12, espaciada</em></div>
+    </div>
+    <p class="note">Las frases de muestra no son eslóganes aprobados.</p>
+  </div>
+</section>
+
+<!-- 05 ELEMENTOS -->
+<section id="elementos" class="s-hueso">
+  <div class="wrap">
+    <div class="sh"><span class="num">05</span><h2>Elementos</h2><p>Recursos para que todo se vea Molina aunque el logo no esté.</p></div>
+    <div class="g3">
+      <div>
+        <div class="pattern"></div>
+        <p class="cap"><b>La línea fina.</b> La diagonal del logo, repetida, como textura de fondo en empaques, papelería y redes. Siempre sutil.</p>
+      </div>
+      <div>
+        <div class="panel" style="background:var(--verde);color:var(--niebla);min-height:260px;display:flex;align-items:center;justify-content:center">
+          <div style="display:flex;align-items:center;gap:18px;width:100%"><div style="flex:1;height:1px;background:rgba(214,216,211,.5)"></div><svg viewBox="0 0 493 567" style="height:34px" class="m"><use href="#iso-s"/></svg><div style="flex:1;height:1px;background:rgba(214,216,211,.5)"></div></div>
+        </div>
+        <p class="cap"><b>El separador.</b> El símbolo entre dos líneas, para cerrar secciones, firmas y cartas.</p>
+      </div>
+      <div>
+        <div class="photo"><span class="lab">Fotografía</span><p style="margin-top:8px;font-size:14px">Luz cálida y puntual · fondos de concreto, verde o plantas · personas reales, hombres y mujeres · encuadres limpios, sin flash ni filtros fuertes.</p></div>
+        <p class="cap"><b>Estilo de foto.</b> Como el salón del video de referencia: sobrio, cálido y con aire.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 PAPELERÍA -->
+<section id="papeleria">
+  <div class="wrap">
+    <div class="sh"><span class="num">06</span><h2>Papelería</h2><p>Documentos para el día a día: cotizaciones, cartas y correo.</p></div>
+    <div class="g2">
+      <div>
+        <div class="a4 mock">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;color:var(--verde)">
+            <div style="display:flex;align-items:center;gap:10px"><svg viewBox="0 0 493 567" style="height:3.2em" class="m"><use href="#iso"/></svg><span class="wm" style="font-size:1.35em">Molin<span class="k">a</span></span></div>
+            <div style="text-align:right"><div class="disp" style="font-size:1.6em">Cotización</div><div style="color:var(--grafito)">N.º 0001 · 04/12/2026</div></div>
+          </div>
+          <div style="display:flex;justify-content:space-between;gap:10px;margin-top:8%;padding-top:4%;border-top:1px solid var(--line)">
+            <div><div class="lab" style="font-size:.8em;color:var(--grafito)">Para</div>Nombre del cliente<br>Teléfono · correo</div>
+            <div style="text-align:right"><div class="lab" style="font-size:.8em;color:var(--grafito)">Válida hasta</div>dd/mm/aaaa</div>
+          </div>
+          <table>
+            <tr><th>Servicio</th><th class="r">Cant.</th><th class="r">Valor</th></tr>
+            <tr><td>Corte y barba</td><td class="r">1</td><td class="r">$45.000</td></tr>
+            <tr><td>Cejas</td><td class="r">1</td><td class="r">$5.000</td></tr>
+            <tr><td style="color:var(--grafito)">Tinte</td><td class="r">—</td><td class="r" style="color:var(--grafito)">Por definir</td></tr>
+          </table>
+          <div style="margin-left:auto;margin-top:5%;width:52%">
+            <div style="display:flex;justify-content:space-between;padding:4px 0">Subtotal<span>$50.000</span></div>
+            <div style="display:flex;justify-content:space-between;padding:8px 10px;background:var(--verde);color:var(--niebla);border-radius:4px;font-weight:700;margin-top:4px">Total<span>$50.000</span></div>
+          </div>
+          <div style="margin-top:auto;padding-top:5%;border-top:1px solid var(--line);color:var(--grafito);display:flex;justify-content:space-between;gap:10px;font-size:.9em"><span>Ciudad Jardín · Bogotá</span><span>WhatsApp · Instagram</span></div>
+        </div>
+        <p class="cap">Cotización · para eventos, novios, grupos o planes · ejemplo con precios actuales</p>
+      </div>
+      <div style="display:grid;gap:24px;align-content:start">
+        <div>
+          <div class="a4 mock" style="aspect-ratio:210/150">
+            <div style="display:flex;justify-content:space-between;align-items:center;color:var(--verde)"><span class="wm" style="font-size:1.5em">Molin<span class="k">a</span></span><svg viewBox="0 0 493 567" style="height:2.6em" class="m"><use href="#iso"/></svg></div>
+            <div style="margin-top:9%;display:grid;gap:8px">
+              <div style="height:7px;background:#E7E8E4;border-radius:4px;width:40%"></div>
+              <div style="height:7px;background:#ECEDEA;border-radius:4px"></div><div style="height:7px;background:#ECEDEA;border-radius:4px"></div><div style="height:7px;background:#ECEDEA;border-radius:4px;width:80%"></div>
+            </div>
+            <div style="margin-top:auto;height:6px;background:var(--verde);border-radius:3px"></div>
+          </div>
+          <p class="cap">Hoja membretada · cartas, recibos y comunicados</p>
+        </div>
+        <div>
+          <div class="mail mock">
+            <p>Gracias por tu visita, te esperamos pronto.</p>
+            <div style="margin-top:18px;padding-top:16px;border-top:1px solid #E2E4DF;display:flex;gap:16px;align-items:center">
+              <div style="width:56px;height:56px;border-radius:12px;background:var(--verde);color:var(--niebla);display:grid;place-items:center;flex:none"><svg viewBox="0 0 493 567" style="height:28px" class="m"><use href="#iso-s"/></svg></div>
+              <div><b>Joel Alejandro Molina</b><div style="color:var(--grafito);font-size:13px">Barbero y fundador · Molina</div><div style="color:var(--grafito);font-size:13px">Ciudad Jardín, Bogotá</div></div>
+            </div>
+          </div>
+          <p class="cap">Firma de correo</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 TARJETAS -->
+<section id="tarjetas" class="s-hueso">
+  <div class="wrap">
+    <div class="sh"><span class="num">07</span><h2>Tarjetas</h2><p>Presentación, fidelización y regalo. Medidas de impresión: 9 × 5 cm y 8,5 × 5,4 cm.</p></div>
+
+    <h3>Tarjeta de presentación · Joel</h3>
+    <div class="g2">
+      <div><div class="card mock" style="background:var(--verde);color:var(--niebla);align-items:center;justify-content:center">
+        <svg viewBox="0 0 493 567" style="height:34%" class="m"><use href="#iso"/></svg>
+        <div class="wm" style="font-size:clamp(13px,1.9vw,20px);margin-top:7%">Molin<span class="k">a</span></div>
+      </div><p class="cap">Frente</p></div>
+      <div><div class="card mock" style="background:var(--niebla)">
+        <div><div class="serif" style="font-weight:600;font-size:clamp(15px,2.2vw,24px);color:var(--verde)">Joel Alejandro Molina</div><div class="lab fs" style="color:var(--grafito);margin-top:4px">Barbero y fundador</div></div>
+        <div class="fs" style="display:flex;justify-content:space-between;align-items:flex-end;gap:10px">
+          <div>WhatsApp · por definir<br>Instagram · por definir<br>Ciudad Jardín, Bogotá</div>
+          <svg viewBox="0 0 493 567" style="height:3.2em;color:var(--verde);flex:none" class="m"><use href="#iso-s"/></svg>
+        </div>
+      </div><p class="cap">Reverso · con código QR a la agenda cuando esté lista</p></div>
+    </div>
+
+    <h3>Tarjeta de fidelización</h3>
+    <div class="g2">
+      <div><div class="card mock" style="background:var(--concreto);color:var(--negro)">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="wm" style="font-size:clamp(11px,1.6vw,17px)">Molin<span class="k">a</span></span><svg viewBox="0 0 493 567" style="height:2.2em" class="m"><use href="#iso-s"/></svg></div>
+        <div><div class="disp" style="font-size:clamp(20px,3.2vw,34px)">Tu silla<br>te espera</div><div class="fs" style="margin-top:6px">Tarjeta de cliente frecuente</div></div>
+      </div><p class="cap">Frente</p></div>
+      <div><div class="card mock" style="background:var(--hueso)">
+        <div class="fs" style="display:flex;justify-content:space-between"><b style="color:var(--verde)">Nombre ____________________</b></div>
+        <div class="stamps">
+          <div class="stamp on"><svg viewBox="0 0 493 567" class="m"><use href="#iso-s"/></svg></div>
+          <div class="stamp on"><svg viewBox="0 0 493 567" class="m"><use href="#iso-s"/></svg></div>
+          <div class="stamp on"><svg viewBox="0 0 493 567" class="m"><use href="#iso-s"/></svg></div>
+          <div class="stamp"></div><div class="stamp"></div><div class="stamp"></div><div class="stamp"></div><div class="stamp"></div><div class="stamp"></div>
+          <div class="stamp gift fs" style="font-weight:700;color:var(--verde)">10</div>
+        </div>
+        <div class="fs" style="color:var(--grafito)">Ejemplo: al completar 10 sellos, tu siguiente corte va por la casa. La condición final la defines tú.</div>
+      </div><p class="cap">Reverso · sellos con el símbolo</p></div>
+    </div>
+
+    <h3>Tarjeta de regalo</h3>
+    <div class="g2">
+      <div><div class="cc mock" style="background:var(--verde);color:var(--niebla);background-image:repeating-linear-gradient(66.9deg,transparent 0 22px,rgba(214,216,211,.16) 22px 23px)">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start"><svg viewBox="0 0 493 567" style="height:2.6em" class="m"><use href="#iso"/></svg><span class="lab fs" style="opacity:.8">Tarjeta de regalo</span></div>
+        <div><div class="disp" style="font-size:clamp(22px,3.4vw,38px)">Un regalo<br>con estilo</div><div class="wm fs" style="margin-top:8px;font-size:clamp(10px,1.3vw,14px)">Molin<span class="k">a</span></div></div>
+      </div><p class="cap">Frente</p></div>
+      <div><div class="cc mock" style="background:var(--niebla)">
+        <div class="fs" style="display:grid;gap:2px">
+          <div class="field">Para<span>______________</span></div>
+          <div class="field">De<span>______________</span></div>
+          <div class="field">Valor<span>$ ___________</span></div>
+          <div class="field">Válida hasta<span>___ / ___ / ___</span></div>
+        </div>
+        <div class="fs" style="display:flex;justify-content:space-between;align-items:center;color:var(--grafito)"><span>Código · MOL-0001</span><span>Agenda con esta tarjeta</span></div>
+      </div><p class="cap">Reverso · el valor y la vigencia se escriben a mano o se imprimen por lote</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 REDES -->
+<section id="redes">
+  <div class="wrap">
+    <div class="sh"><span class="num">08</span><h2>Redes</h2><p>Instagram, historias, destacados y mensajes de WhatsApp.</p></div>
+    <div class="g3">
+      <div><div class="sq mock" style="background:var(--verde);color:var(--niebla)">
+        <div class="lab" style="opacity:.8">Bogotá · Ciudad Jardín</div>
+        <div style="text-align:center"><svg viewBox="0 0 493 567" style="height:90px;margin:0 auto" class="m"><use href="#iso"/></svg><div class="disp" style="font-size:clamp(26px,3.4vw,34px);margin-top:24px">Clase sin<br>estereotipos</div></div>
+        <div style="text-align:center;font-weight:700;border:1px solid var(--niebla);border-radius:10px;padding:11px">Agenda tu cita</div>
+      </div><p class="cap">Post · marca</p></div>
+      <div><div class="sq mock" style="background:var(--niebla)">
+        <div style="text-align:center"><div class="disp" style="font-size:clamp(28px,3.6vw,36px);color:var(--verde)">Servicios</div><div class="lab" style="color:var(--grafito);margin-top:8px">Molina · Bogotá</div></div>
+        <div style="font-size:15px">
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #B4B8B2"><span>Corte</span><b>$30.000</b></div>
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #B4B8B2"><span>Corte y barba</span><b>$45.000</b></div>
+          <div style="display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid #B4B8B2;border-bottom:1px solid #B4B8B2"><span>Cejas</span><b>$5.000</b></div>
+        </div>
+        <div style="text-align:center;font-size:13px;color:var(--grafito)">Bebida de cortesía con tu servicio</div>
+      </div><p class="cap">Post · menú de servicios</p></div>
+      <div><div class="sq mock" style="background:var(--concreto)">
+        <div class="lab">Antes y después</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;height:52%">
+          <div style="background:var(--grafito);border-radius:10px;display:flex;align-items:flex-end;padding:10px;color:var(--niebla);font-size:12px;font-weight:600">Antes</div>
+          <div style="background:var(--negro);border-radius:10px;display:flex;align-items:flex-end;padding:10px;color:var(--niebla);font-size:12px;font-weight:600">Después</div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="disp" style="font-size:22px">Corte y barba</span><svg viewBox="0 0 493 567" style="height:28px;color:var(--verde)" class="m"><use href="#iso-s"/></svg></div>
+      </div><p class="cap">Post · trabajos (aquí van las fotos)</p></div>
+    </div>
+    <div class="g3" style="margin-top:28px;align-items:start">
+      <div><div class="phone mock" style="background:var(--verde);color:var(--niebla);max-width:300px">
+        <div class="lab" style="opacity:.8">Nuevo en Molina</div>
+        <div class="disp" style="font-size:clamp(34px,4.4vw,44px)">Tu estilo,<br>sin reglas.</div>
+        <div style="background:var(--niebla);color:var(--verde);text-align:center;padding:14px;border-radius:12px;font-weight:700">Agenda tu cita</div>
+      </div><p class="cap">Historia</p></div>
+      <div>
+        <div class="panel" style="background:var(--hueso)">
+          <div style="display:flex;gap:18px;align-items:center">
+            <div style="width:86px;height:86px;border-radius:50%;background:var(--verde);color:var(--niebla);display:grid;place-items:center;flex:none"><svg viewBox="0 0 493 567" style="height:40px" class="m"><use href="#iso-s"/></svg></div>
+            <div><b>molina</b><div style="font-size:13px;color:var(--grafito)">Barbería · Bogotá</div><div style="font-size:14px;margin-top:4px">Corte, barba y color en Ciudad Jardín. Agenda tu cita ↓</div></div>
+          </div>
+          <div class="hl" style="margin-top:24px"><div><span>Citas</span>Agenda</div><div><span>Cortes</span>Trabajos</div><div><span>Menú</span>Servicios</div><div><span>Mapa</span>Ubicación</div></div>
+        </div>
+        <p class="cap">Perfil y portadas de destacados · el usuario está por definir</p>
+      </div>
+      <div>
+        <div class="wa mock">
+          <div class="b"><b style="color:var(--verde)">Molina</b><br>¡Hola! Tu cita quedó para el <b>viernes a las 4:00 p. m.</b> con Joel. Te esperamos en Ciudad Jardín. Si necesitas moverla, respóndenos aquí. ✂️</div>
+        </div>
+        <p class="cap">Mensaje de confirmación de cita · ejemplo del tono de la marca</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 09 ESPACIO -->
+<section id="espacio" class="s-hueso">
+  <div class="wrap">
+    <div class="sh"><span class="num">09</span><h2>Espacio</h2><p>La marca en el local: fachada, uniforme y detalles para el cliente.</p></div>
+    <div class="facade mock">
+      <div class="sign"><svg viewBox="0 0 493 567" style="height:52%;color:var(--niebla)" class="m"><use href="#iso"/></svg><span class="wm" style="font-size:clamp(18px,4vw,44px)">Molin<span class="k">a</span></span></div>
+      <div class="glass"><i></i><i></i><i></i></div>
+    </div>
+    <p class="cap">Aviso de fachada · letras retroiluminadas en niebla sobre verde</p>
+    <div class="g3" style="margin-top:36px">
+      <div><div class="stage" style="background:var(--niebla)"><div class="apron"><svg viewBox="0 0 493 567" style="height:46px" class="m"><use href="#iso-s"/></svg><span class="wm" style="font-size:12px">Molin<span class="k">a</span></span></div></div><p class="cap">Delantal · bordado en niebla sobre grafito</p></div>
+      <div><div class="stage" style="background:var(--concreto)"><div class="cup"><svg viewBox="0 0 493 567" style="height:46px" class="m"><use href="#iso-s"/></svg><span class="lab" style="font-size:9px">Cortesía de la casa</span></div></div><p class="cap">Vaso de bebida de cortesía</p></div>
+      <div><div class="stage" style="background:var(--hueso);border:1px solid var(--line)"><div class="bag"><svg viewBox="0 0 493 567" style="height:56px" class="m"><use href="#iso"/></svg><span class="wm" style="font-size:13px">Molin<span class="k">a</span></span></div></div><p class="cap">Bolsa para productos</p></div>
+    </div>
+    <div class="g3" style="margin-top:24px">
+      <div><div class="stage" style="background:var(--verde)"><div style="width:150px;height:150px;border-radius:50%;background:var(--niebla);color:var(--verde);display:grid;place-items:center;position:relative">
+        <svg viewBox="0 0 150 150" style="position:absolute;inset:0;width:150px;height:150px"><defs><path id="c" d="M75,75 m-56,0 a56,56 0 1,1 112,0 a56,56 0 1,1 -112,0"/></defs><text font-family="Manrope" font-weight="700" font-size="11" letter-spacing="4.2" fill="#24483A"><textPath href="#c">MOLINA · BOGOTÁ · CIUDAD JARDÍN ·</textPath></text></svg>
+        <svg viewBox="0 0 493 567" style="height:46px" class="m"><use href="#iso-s"/></svg></div></div><p class="cap">Sticker y sello</p></div>
+      <div><div class="stage" style="background:var(--niebla)"><div style="background:var(--hueso);padding:24px 26px;border-radius:6px;width:min(260px,90%)" class="mock">
+        <div class="disp" style="font-size:22px;text-align:center;color:var(--verde)">Bebidas</div>
+        <div style="font-size:12px;margin-top:14px;display:grid;gap:6px">
+          <div style="display:flex;justify-content:space-between"><span>Bebida base</span><b>Cortesía</b></div>
+          <div style="display:flex;justify-content:space-between;color:var(--grafito)"><span>Carta a la venta</span><span>Por definir</span></div>
+        </div>
+      </div></div><p class="cap">Carta de bebidas · qué bebidas van en cada nivel está por definir</p></div>
+      <div><div class="stage" style="background:var(--negro)"><div style="border:1px solid var(--grafito);border-radius:10px;padding:22px;color:var(--hueso);text-align:center;width:min(240px,90%)">
+        <svg viewBox="0 0 493 567" style="height:40px;margin:0 auto;color:var(--niebla)" class="m"><use href="#iso-s"/></svg>
+        <div class="lab" style="margin-top:14px;color:var(--niebla)">Wi-Fi</div><div style="font-size:13px;color:var(--concreto);margin-top:4px">Red · Molina<br>Clave · en recepción</div>
+      </div></div><p class="cap">Señalética interior · ejemplo con el Wi-Fi</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center">
+    <div style="display:flex;align-items:center;gap:14px;color:var(--hueso)"><svg viewBox="0 0 493 567" style="height:34px" class="m"><use href="#iso"/></svg><span class="wm">Molin<span class="k">a</span></span></div>
+    <p style="max-width:560px">Propuesta de libro de marca, versión 1. Los datos de contacto, la condición de la tarjeta de fidelización y la carta de bebidas se completan cuando los definas.</p>
+  </div>
+</footer>
+</body>
+</html>
